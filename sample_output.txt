@@ -1,0 +1,11 @@
+Group sync check (as of 2026-12-08, stale after 90 days)
+
+DISTRICT              ROLE              GROUP                     STATUS      DETAIL
+Example District A    Admin             Staff-Admins              OK          group exists, recent, has members
+Example District A    Responder         Staff-Responders          OK          group exists, recent, has members
+Example District A    Site Responder    Staff-SiteResponders      STALE       last modified 2026-06-14 (177 days ago)
+Example District A    Test Group        Staff-TestGroup           EMPTY       group has 0 members
+Example District A    Security Officer  Staff-SecurityOfficers    ID_MISMATCH name found with a different ID (11111111-aaaa-4000-8000-000000000009); group was likely recreated
+Example District A    Substitute        Staff-Substitutes         MISSING     mapped group ID not found in directory export
+
+Summary: EMPTY=1, ID_MISMATCH=1, MISSING=1, OK=2, STALE=1
