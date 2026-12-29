@@ -1,0 +1,7 @@
+district,platform_role,mapped_group_name,mapped_group_object_id
+Example District A,Admin,Staff-Admins,11111111-aaaa-4000-8000-000000000001
+Example District A,Responder,Staff-Responders,11111111-aaaa-4000-8000-000000000002
+Example District A,Site Responder,Staff-SiteResponders,11111111-aaaa-4000-8000-000000000003
+Example District A,Test Group,Staff-TestGroup,11111111-aaaa-4000-8000-000000000004
+Example District A,Security Officer,Staff-SecurityOfficers,11111111-aaaa-4000-8000-000000000008
+Example District A,Substitute,Staff-Substitutes,11111111-aaaa-4000-8000-000000000007
